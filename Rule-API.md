@@ -13,13 +13,9 @@
   `tag=<string>`
 
   `attributes=[{
-
      name: <string>,
-
      fixedValue: <string>, //constant string for attribute
-
      textValue: <boolean> // true if placeholder is needed in attribute value
-
    }]`
 
 * Success response :
