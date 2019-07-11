@@ -1,7 +1,9 @@
 * Purpose : This is an additional API for adding new concepts with tag and attributes.
 
 * URL : `/create-rule`
+
 * Method : `POST`
+
 * Request body : 
   
   Required :
@@ -11,9 +13,13 @@
   `tag=<string>`
 
   `attributes=[{
+
      name: <string>,
+
      fixedValue: <string>, //constant string for attribute
+
      textValue: <boolean> // true if placeholder is needed in attribute value
+
    }]`
 
 * Success response :
@@ -31,14 +37,23 @@
 * Sample call :
 
    `curl -X POST \
+
     http://localhost:8000/create-rule \
+
     -H 'Content-Type: application/json' \
+
     -d '{
+
 	"concept" : "links",
+
 	"tag" : "a",
+
 	"attributes" : [{
+
 		"name": "href",
+
 		"fixedValue": "",
+
 		"textValue": true
 	}]
     }'`
